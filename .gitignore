@@ -1,0 +1,10 @@
+terraform.exe
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.pem
+*.key
+.env
+crash.log
+crash.*.log
